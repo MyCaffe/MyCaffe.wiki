@@ -8,4 +8,6 @@ Check out the growing list of [MyCaffe Samples](https://github.com/MyCaffe/MyCaf
 
 And finally, check out the samples included in the [MyCaffe Nuget Package](https://www.nuget.org/packages/MyCaffe).
 
+If you have sample suggestions or would like more documentation on different aspects of MyCaffe, just let us know and we will see what we can do.
+
 Happy Deep Learning!
